@@ -1,0 +1,71 @@
+Create a React project with TailwindCSS and shadcn/ui.
+
+Requirements:
+1. Enable dark mode (default to dark).
+2. Use ONLY shadcn/ui components (no custom styling).
+3. App: Temple POS with 4 donation options:
+   - Recurring Donation
+   - Seva Booking
+   - Material Donation
+   - Custom Donation
+
+4. Routing:
+   - Use react-router-dom for navigation.
+   - Home screen with 4 large Card buttons → navigate to respective pages.
+   - Keyboard shortcuts on Home:
+     - 1 = Recurring Donation
+     - 2 = Seva Booking
+     - 3 = Material Donation
+     - 4 = Custom Donation
+
+5. Common Donor Fields (all donation types):
+   - Name (required)
+   - Email (required)
+   - Phone (required)
+   - PAN (optional)
+   - Date of Birth (optional)
+   - Special Note (optional)
+
+6. Donation Page Details:
+   - **Recurring Donation Page**
+     - Amounts: ₹252, ₹504, ₹1008, ₹2016, ₹4032, ₹8064, Custom Amount
+     - Duration Selector: 12 mo, 24 mo, 36 mo, 48 mo, 60 mo, 72 mo, Custom Months
+     - Donor details form (as above)
+     - Summary Card
+     - Proceed button → triggers a dummy Razorpay checkout popup (just console.log success).
+   - **Seva Booking Page**
+     - Seva Selector (Select/RadioGroup: Annadanam, Archana, Abhishekam, etc.)
+     - Date Picker (shadcn Calendar)
+     - Donor details form
+     - Proceed button → dummy Razorpay checkout
+   - **Material Donation Page**
+     - Donor details form
+     - Input: Material Name
+     - Input: Quantity
+     - Proceed button → dummy Razorpay checkout
+   - **Custom Donation Page**
+     - Input: Donation Amount
+     - Donor details form
+     - Proceed button → dummy Razorpay checkout
+
+7. Receipt Page:
+   - After "payment success", show receipt in a Card.
+   - Display donor info + donation details.
+   - Buttons: Print / Download / Back to Home.
+   - No real backend integration (just simulate).
+
+8. Keyboard shortcuts inside forms:
+   - Enter = Submit donation form (triggers dummy payment + receipt)
+   - Esc = Go back to Home
+
+9. Layout:
+   - Global top bar with temple name/logo + Home button.
+   - Centered container, max-w-lg.
+   - Cards for each section.
+   - Large buttons for touch-friendliness.
+
+Output:
+- Complete working React app with TailwindCSS + shadcn/ui.
+- Pages: Home.jsx, RecurringDonation.jsx, SevaBooking.jsx, MaterialDonation.jsx, CustomDonation.jsx, Receipt.jsx.
+- Razorpay integration = dummy (console.log on submit).
+- Only frontend — no backend, no WhatsApp API, no real invoices.
