@@ -17,7 +17,7 @@ export function Layout({ children }: LayoutProps) {
             <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
               <Flame className="w-5 h-5 text-primary-foreground" />
             </div>
-            <h1 className="text-xl font-bold text-foreground">Shri Mahadev Temple</h1>
+            <h1 className="text-xl font-bold text-foreground">Tirupati Balaji Temple Charkop POS</h1>
           </div>
           <Button 
             variant="secondary" 

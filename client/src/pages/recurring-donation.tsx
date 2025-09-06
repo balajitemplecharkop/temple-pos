@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { ArrowLeft, CreditCard } from "lucide-react";
 import { useLocation } from "wouter";
-import { recurringDonationSchema, type RecurringDonationForm } from "@shared/schema";
+import { recurringDonationSchema, type RecurringDonationForm } from "@/lib/schema";
 import { DonorForm } from "@/components/donor-form";
 import { processPayment, generateReceiptNumber } from "@/lib/payment";
 import { useToast } from "@/hooks/use-toast";

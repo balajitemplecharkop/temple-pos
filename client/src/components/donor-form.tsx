@@ -11,7 +11,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { UseFormReturn } from "react-hook-form";
-import { DonorDetails } from "@shared/schema";
+import { DonorDetails } from "@/lib/schema";
 
 interface DonorFormProps {
   form: UseFormReturn<any>;
